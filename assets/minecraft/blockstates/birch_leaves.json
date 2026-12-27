@@ -1,0 +1,14 @@
+{
+    "variants": {
+        "": [
+		{ "model": "block/birch_leaves_1" },
+		{ "model": "block/birch_leaves_2" },
+		{ "model": "block/birch_leaves_3" },
+		{ "model": "block/birch_leaves_4" },
+		{ "model": "block/birch_leaves_5" },
+		{ "model": "block/birch_leaves_6" },
+		{ "model": "block/birch_leaves_7" },
+		{ "model": "block/birch_leaves_8" }
+		]
+    }
+}

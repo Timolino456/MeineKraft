@@ -1,0 +1,11 @@
+{
+	"parent": "block/bush_3",
+	"textures": {
+		"0": "spruce_leaves",
+		"1": "bush/spruce_bush_3",
+		"2": "bush/spruce_bush_3",
+		"4": "bush/spruce_bush_3",
+		"5": "bush/spruce_bush_3",
+		"particle": "spruce_leaves"
+	}
+}
