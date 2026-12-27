@@ -1,2 +1,16 @@
 # MeineKraft
-Das MeineKraft Fanmade Resourcepack, mit Bugfixes, angepassten und einigen neuen Texturen
+Das MeineKraft Fanmade Resourcepack, mit Bugfixes, angepassten und einigen neuen Texturen.
+
+Die meisten Texturen in diesem Resourcepack wurden von [Honeyball](https://www.youtube.com/@HoneyballLP) (heute [KritzelPixel](https://www.twitch.tv/kritzelpixel)) erstellt. Die Rechte an diesen Texturen hat entsprechend KritzelPixel. Dieses GitHub repository dient demenstrechend nur dazu, das Resourcepack "am Leben" zu halten, da die Ersteller des MeineKraft Fanmade Packs offenbar keine Zeit mehr haben. Für die Downloads des damaligen Originals, siehe [www.dein-infotext.blogspot.de](https://dein-infotext.blogspot.com/p/texturen-pack.html) — in den Kommmentaren von einigen anderen Posts auf diesem Blog sind auch Links zu alten Downloads auffindbar. Für die Downloads zum Fanmade Pack bis zur Minecraft Version 1.21.7, siehe [Curseforge](https://www.curseforge.com/minecraft/texture-packs/meinekraft-fanmade).
+
+Einige Texturen in diesem Resourcepack wurden von Fans des Originals gemacht, entweder um nie publizierte Texturen nachzumachen (zum Beispiel die Versicherungsvertreter Creeper und andere von WormsBoy1), oder später um Texturen für neue Updates zu erstellen (Merlinmo, ACGaming, loeron5).
+Einige wenige (siehe commit history) wurden von mir (Timolino456) bearbeitet, damit diese besser aussehen, richtig funktionieren oder ebenfalls für neue Updates, z.B. die Texturen für die neuen Poplar-Bäume. Da ich kein Texture Artist bin, kann ich leider nur einfache Bearbeitungen vornehmen.
+
+————————————————————————————————————————
+
+The MeineKraft Fanmade resource pack, featuring bug fixes, adjustments, and several new textures.
+
+Most of the textures in this resource pack were created by [Honeyball](https://www.youtube.com/@HoneyballLP) (now known as [KritzelPixel](https://www.twitch.tv/kritzelpixel)), who retains the rights to them. This GitHub repository serves solely to keep the resource pack "alive," as the original creators of the MeineKraft Fanmade pack appear to no longer have the time to maintain it. For downloads of the original version, please visit [www.dein-infotext.blogspot.de](https://dein-infotext.blogspot.com/p/texturen-pack.html) — links to older downloads can also be found in the comments section of various other posts on that blog. For downloads of the original fan-made pack up to Minecraft 1.21.7, see [Curseforge](https://www.curseforge.com/minecraft/texture-packs/meinekraft-fanmade).
+
+Some textures in this pack were created by fans of the original—either to recreate textures that were never officially released (such as the "insurance agent" Creeper and others by WormsBoy1) or to develop textures for newer game updates (contributed by Merlinmo, ACGaming, and loeron5).
+A small number of textures (see the commit history) have been edited by me (Timolino456) to improve their appearance, ensure they function correctly, or to support new game updates—for example, the textures for the new poplar trees. As I am not a texture artist, I am limited to making only simple adjustments.
