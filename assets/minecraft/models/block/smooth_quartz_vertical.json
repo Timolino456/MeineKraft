@@ -1,0 +1,6 @@
+{
+    "parent": "block/cube_all_vertical",
+    "textures": {
+        "all": "block/quartz_block_bottom"
+    }
+}
