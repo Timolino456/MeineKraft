@@ -1,6 +1,0 @@
-{
-    "parent": "item/mob_bucket",
-    "textures": {
-        "0": "item/egg_ravager"
-    }
-}
